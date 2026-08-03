@@ -1,0 +1,21 @@
+keys/
+users.db
+users.db-*
+*.pyc
+__pycache__/
+.env
+billing_*.json
+load_test*.json
+load_test*.log
+load_test.py
+economics_measured.json
+.DS_Store
+*.txt
+!requirements.txt
+!start_railway.sh
+
+# локальный мусор, не для репо
+results.md
+cal.py
+tic_tac_toe.py
+*.db
